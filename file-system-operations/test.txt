@@ -1,0 +1,5 @@
+Hello World
+This is a test file
+ERROR Something went wrong
+WARN Low memory
+INFO Program running

@@ -1,0 +1,5 @@
+INFO Server started
+WARN Memory usage high
+ERROR Database failed
+INFO Request received
+ERROR Timeout

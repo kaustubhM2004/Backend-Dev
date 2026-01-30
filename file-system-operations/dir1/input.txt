@@ -1,0 +1,11 @@
+INFO Application started at 10:45
+INFO User login successful
+WARN Cache size nearing limit
+INFO Request sent to server
+ERROR Failed to fetch user profile
+INFO Retrying request
+WARN Network latency detected
+INFO Request successful
+ERROR Disk write failure
+INFO Application shutting down
+
